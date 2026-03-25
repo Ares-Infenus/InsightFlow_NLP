@@ -20,7 +20,7 @@ def main():
 
     # Step 1: Download
     max_samples = 50000  # Limit for reasonable processing time
-    df = download_amazon_reviews(subset="Electronics", max_samples=max_samples)
+    df = download_amazon_reviews(lang="en", max_samples=max_samples)
     save_raw_data(df)
 
     # Step 2: Preprocess

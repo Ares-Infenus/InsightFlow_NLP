@@ -4,59 +4,52 @@ import hashlib
 from pathlib import Path
 
 import pandas as pd
-from datasets import load_dataset
+from huggingface_hub import hf_hub_download
 from loguru import logger
 
 from src.config import settings
 
 
 def download_amazon_reviews(
-    subset: str = "Electronics",
+    lang: str = "en",
     max_samples: int | None = None,
 ) -> pd.DataFrame:
     """Download Amazon Reviews dataset and return as DataFrame.
 
+    Uses 'mteb/amazon_reviews_multi' (JSONL format) which contains
+    multilingual product reviews with 0-4 labels (mapped to 1-5 star ratings).
+
     Args:
-        subset: Product category to download.
+        lang: Language code (default 'en' for English).
         max_samples: Limit number of samples (None for all).
 
     Returns:
-        DataFrame with columns: text, rating, title.
+        DataFrame with columns: text, rating.
     """
-    logger.info(f"Downloading Amazon Reviews ({subset}) from HuggingFace...")
+    logger.info(f"Downloading Amazon Reviews Multi ({lang}) from HuggingFace...")
 
-    dataset = load_dataset(
-        "McAuley-Lab/Amazon-Reviews-2023",
-        f"raw_review_{subset}",
-        split="full",
-        trust_remote_code=True,
+    jsonl_path = hf_hub_download(
+        "mteb/amazon_reviews_multi",
+        f"{lang}/train.jsonl",
+        repo_type="dataset",
     )
 
-    if max_samples:
-        dataset = dataset.select(range(min(max_samples, len(dataset))))
+    df = pd.read_json(jsonl_path, lines=True)
 
-    df = dataset.to_pandas()
+    # Map label 0-4 to rating 1-5 and extract title from text
+    df["rating"] = df["label"] + 1
 
-    # Standardize column names
-    column_map = {
-        "text": "text",
-        "reviewText": "text",
-        "rating": "rating",
-        "overall": "rating",
-        "title": "title",
-        "summary": "title",
-    }
+    # Shuffle before sampling to ensure all rating classes are represented
+    if max_samples and max_samples < len(df):
+        df = df.sample(n=max_samples, random_state=settings.random_seed).reset_index(drop=True)
 
-    renamed = {}
-    for old_name, new_name in column_map.items():
-        if old_name in df.columns and new_name not in renamed.values():
-            renamed[old_name] = new_name
-
-    df = df.rename(columns=renamed)
+    # Some reviews have "title\nbody" format — split them
+    split_text = df["text"].str.split("\n", n=1, expand=True)
+    df["title"] = split_text[0]
+    df["text"] = split_text[1].fillna(split_text[0])
 
     # Keep only the columns we need
-    keep_cols = [c for c in ["text", "rating", "title"] if c in df.columns]
-    df = df[keep_cols].copy()
+    df = df[["text", "rating", "title"]].copy()
 
     # Drop rows without text
     df = df.dropna(subset=["text"])

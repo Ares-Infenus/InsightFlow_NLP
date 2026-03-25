@@ -1,16 +1,201 @@
-text,rating,title
-"Excellent noise cancelling headphones. Best I've ever owned!",5,"Amazing headphones"
-"The battery dies after just 2 hours. Completely useless for long flights.",1,"Terrible battery"
-"Good sound quality for the price. Nothing extraordinary but solid.",3,"Decent headphones"
-"These earbuds changed my life! Crystal clear audio and perfect fit.",5,"Life changing"
-"Broke after one week. Cheap plastic construction. Very disappointed.",1,"Broke quickly"
-"Average product. Works as described but nothing special about it.",3,"Just okay"
-"Love the wireless feature and the charging case is very convenient.",5,"Great wireless earbuds"
-"Sound quality is muddy and bass is way too heavy. Not balanced at all.",2,"Poor sound"
-"Comfortable to wear for hours. Perfect for working from home.",4,"Very comfortable"
-"Returned immediately. Did not fit my ears and kept falling out.",1,"Did not fit"
-"The microphone quality is surprisingly good for video calls.",4,"Good mic"
-"Overpriced for what you get. There are much better options available.",2,"Overpriced"
-"Perfect gift for my teenager. She absolutely loves the pink color.",5,"Great gift"
-"Connection keeps dropping every few minutes. Very frustrating experience.",1,"Connection issues"
-"Solid build quality and comes with a nice carrying case.",4,"Well built"
+text,rating,title,clean_text,sentiment_label,text_length,word_count
+"
+Little smaller than I thought, but its adorable and I love the feel. I need about 2 sizes bigger.",3,"Adorable, just a bit small and tight","Little smaller than I thought, but its adorable and I love the feel. I need about 2 sizes bigger.",neutral,97,19
+"
+Unable to assemble because there were only 6 of the 8 screws needed. Really disappointed especially since I was patient when my order was delivered on the date promised (prime shipping) and I wasn't even notified of the delay....looks like it would be a nice clothing rack had I been able to put it together.",2,Missing Hardware,Unable to assemble because there were only 6 of the 8 screws needed. Really disappointed especially since I was patient when my order was delivered on the date promised (prime shipping) and I wasn't even notified of the delay....looks like it would be a nice clothing rack had I been able to put it together.,negative,308,55
+"
+Great info from a history buff",4,Cheap,Great info from a history buff,positive,30,6
+"
+This was for my daughter who is obsessed with all things Hamilton. She issued the 5-star rating, and would have given more stars if available.",5,This was for my daughter who is obsessed with all ...,"This was for my daughter who is obsessed with all things Hamilton. She issued the 5-star rating, and would have given more stars if available.",positive,142,25
+"
+Bought these to store our comic books and they're perfect. Also look clean on our shelves.",5,Great for comic book storage,Bought these to store our comic books and they're perfect. Also look clean on our shelves.,positive,90,16
+"
+This timer was just what I needed for the first 2 years...Loud enough to hear in another room, found the longer ring time helpful as well...very easy to set. Unfortunately after 2 years of occasional use it broke! Wasn’t dropped just quit ringing. So now I’m looking for another and hope it will last longer!",3,Worked great but only for 2 years,"This timer was just what I needed for the first 2 years...Loud enough to hear in another room, found the longer ring time helpful as well...very easy to set. Unfortunately after 2 years of occasional use it broke! Wasnt dropped just quit ringing. So now Im looking for another and hope it will last longer!",neutral,306,55
+"
+I really didn't have high expectations for this, I've been through so many mops trying to find one that doesn't streak my dark vinyl floors. I was pleasantly suprised!! I love it so far. Good bye swiffer :) I was so sick of buying those things by the case.",5,Really really like it,"I really didn't have high expectations for this, I've been through so many mops trying to find one that doesn't streak my dark vinyl floors. I was pleasantly suprised!! I love it so far. Good bye swiffer :) I was so sick of buying those things by the case.",positive,256,49
+"
+The 2 original mayo were fine. The Chipotle Lime was a liquid oily consistency. I contacted Amazon and they made a refund. Amazon was great, the product wasn't so great.",3,The 2 original mayo were fine. The Chipotle Lime was a liquid oily consistency,"The 2 original mayo were fine. The Chipotle Lime was a liquid oily consistency. I contacted Amazon and they made a refund. Amazon was great, the product wasn't so great.",neutral,169,30
+"
+Not even an year that i purchased these, they started breaking while stirring curry.",2,Two Stars,"Not even an year that i purchased these, they started breaking while stirring curry.",negative,84,14
+"
+The most comfortable thing I've ever put on w/o looking frumpy. Usually, loose clothes make you look like you're hiding something. With this outfit, even you were, no one would notice. And it's stylish, can be work in so many different ways.",5,I plan on ordering this in every color,"The most comfortable thing I've ever put on w/o looking frumpy. Usually, loose clothes make you look like you're hiding something. With this outfit, even you were, no one would notice. And it's stylish, can be work in so many different ways.",positive,241,42
+"
+Smile laundry bag, there are more dirty clothes to see this bag will be happy. Very good quality!",5,there are more dirty clothes to see this bag will be happy,"Smile laundry bag, there are more dirty clothes to see this bag will be happy. Very good quality!",positive,97,18
+"
+I found this quiet surprisingly work well.",5,It works.,I found this quiet surprisingly work well.,positive,42,7
+"
+was damaged very easily",1,One Star,was damaged very easily,negative,23,4
+"
+Good but it arrived without sling",2,Two Stars,Good but it arrived without sling,negative,33,6
+"
+I bought these specifically for the leak proof quality. I pack fruit in my daughter's lunch every day. Her lunch bag is sticky everyday from the leakage.",2,Not leakproof,I bought these specifically for the leak proof quality. I pack fruit in my daughter's lunch every day. Her lunch bag is sticky everyday from the leakage.,negative,153,27
+"
+Did not receive product.",1,One Star,Did not receive product.,negative,24,4
+"
+The lavender scent is non-existent and this litter does nothing for odor control. I was using World's Best in the original formula and thought the lavender would be a better alternative but I was wrong. My apartment starts to smell like cat urine as soon as my cat uses his litter box and the smell lingers for hours after I clean it out. I recommend sticking with the original unscented version.",2,No odor control,The lavender scent is non-existent and this litter does nothing for odor control. I was using World's Best in the original formula and thought the lavender would be a better alternative but I was wrong. My apartment starts to smell like cat urine as soon as my cat uses his litter box and the smell lingers for hours after I clean it out. I recommend sticking with the original unscented version.,negative,396,71
+"
+took a second to figure out that the IN on the dc input side triggers the relay. Will not trigger with just dc + and - connected.",5,does need the in connector connected as well as dc+ and - to trigger,took a second to figure out that the IN on the dc input side triggers the relay. Will not trigger with just dc + and - connected.,positive,129,27
+"
+I really wanted it for a fondant mold but it didn't work out so good. So I went with the melted chocolate.",4,Melted chocolate only!,I really wanted it for a fondant mold but it didn't work out so good. So I went with the melted chocolate.,positive,106,22
+"
+I had a really hard time with weeding this htv. It ripped pretty easily.",2,Difficult to weed,I had a really hard time with weeding this htv. It ripped pretty easily.,negative,72,14
+"
+No sling of the tire shine after being driven like most tire shines. After drying, stays on through at least 3-4 pressure washes. Very happy!",5,No sling of the tire shine after being driven like most tire shines,"No sling of the tire shine after being driven like most tire shines. After drying, stays on through at least 3-4 pressure washes. Very happy!",positive,141,25
+"
+Sound quality is bad. Straight up. But they do work, and they are comfortable. You get what you pay for.",2,"Sound quality is bad. Straight up. But they do work, and they are comfortable.","Sound quality is bad. Straight up. But they do work, and they are comfortable. You get what you pay for.",negative,104,20
+"
+I already buy this but, found it cheaper through here. I love that I don't have to keep buying little boxes in the store ( usually comes with 6) this is a better quantity for me. I eat this in the morning before leaving to work and it holds me good. I recommend this product.",5,I like it.,"I already buy this but, found it cheaper through here. I love that I don't have to keep buying little boxes in the store ( usually comes with 6) this is a better quantity for me. I eat this in the morning before leaving to work and it holds me good. I recommend this product.",positive,275,55
+"
+Our 4th grade son loves Fort Nite and loved the look of this backpack; unfortunately after using if for only 2 weeks the main compartment zipper came apart. This is after we babied it because the zipper kept separating after being zipped closed, so we would have re zip until it would seal. The company told us we could keep the backpack and receive a 40% refund (what can you really do with a broken backpack?) or return it (at our cost) to receive the full refund. So just because of the principle of the whole thing we did return it for a refund, which we have been told we will receive in a few days.",2,Loved the Fort Nite theme; inferior quality,"Our 4th grade son loves Fort Nite and loved the look of this backpack; unfortunately after using if for only 2 weeks the main compartment zipper came apart. This is after we babied it because the zipper kept separating after being zipped closed, so we would have re zip until it would seal. The company told us we could keep the backpack and receive a 40% refund (what can you really do with a broken backpack?) or return it (at our cost) to receive the full refund. So just because of the principle of the whole thing we did return it for a refund, which we have been told we will receive in a few days.",negative,604,116
+"
+Not small at all! It fits around her neck, however it is so wide it rubs her skin...She is a little chihuahua.",3,Well...,"Not small at all! It fits around her neck, however it is so wide it rubs her skin...She is a little chihuahua.",neutral,110,22
+"
+I am not terribly happy with the sharpener! It is OK but I have had better results over the past 25 years with a Norton tripple stone set. As a butcher I need SHARP knives and this sharpener just is not delivering the quality edge I have been able to get in the past. I watched all of the available videos before I ordered the sharpening system, when it arrived I read the manual a couple of times while looking at the system and then I watched all of the videos again as I set the sharpening system up. When I put my first knife on it I had a video playing so I could listen to it as I was going through the motions. I attempted to sharpen 6 Victorinox knives that are HC stainless and one carbon knife the carbon knife stained the stone so bad it no longer looks white it is red. I DID put dish soap in the lube water to make clean ip easier but it sis not help, even soaking the stone did not help. The entire ONE HUNDRED AND SIXTY FIVE DOLLAR system is sitting in a drawer right now and will likely never be used again. The money would have been better spent on a set of Norton Tri Hone Stones and holder!",1,Not worth the money!,"I am not terribly happy with the sharpener! It is OK but I have had better results over the past 25 years with a Norton tripple stone set. As a butcher I need SHARP knives and this sharpener just is not delivering the quality edge I have been able to get in the past. I watched all of the available videos before I ordered the sharpening system, when it arrived I read the manual a couple of times while looking at the system and then I watched all of the videos again as I set the sharpening system up. When I put my first knife on it I had a video playing so I could listen to it as I was going through the motions. I attempted to sharpen 6 Victorinox knives that are HC stainless and one carbon knife the carbon knife stained the stone so bad it no longer looks white it is red. I DID put dish soap in the lube water to make clean ip easier but it sis not help, even soaking the stone did not help. The entire ONE HUNDRED AND SIXTY FIVE DOLLAR system is sitting in a drawer right now and will likely never be used again. The money would have been better spent on a set of Norton Tri Hone Stones and holder!",negative,1109,222
+"
+Material quality and size makes it excellent for traveling. Current size is not exactly what you can imagine in the Amazon site Good service from the seller.",5,Good,Material quality and size makes it excellent for traveling. Current size is not exactly what you can imagine in the Amazon site Good service from the seller.,positive,157,27
+"
+The topper on some of the ornaments were broken. Discovered it after already starting to decorate tree",3,Some broken caps,The topper on some of the ornaments were broken. Discovered it after already starting to decorate tree,neutral,102,17
+"
+Poor quality, cheap see-thru fabric, arrived with a hole in the stomachs area :(",1,One Star,"Poor quality, cheap see-thru fabric, arrived with a hole in the stomachs area :(",negative,80,14
+"
+Case is little bit too small. Every single cutout is pulled back by 1 to 2 mm making microphone, charging port, speaker and headphone jack all misaligned just enough to cause issues when plugging it in.",2,Bit too small,"Case is little bit too small. Every single cutout is pulled back by 1 to 2 mm making microphone, charging port, speaker and headphone jack all misaligned just enough to cause issues when plugging it in.",negative,202,36
+"
+Its better than most of whats on the TV these days but like some others I was disappointed with the writing in both this and the preceding season. I don't know if they ran out of ideas or strayed from the original premise to much for my liking but it just wasn't the old CSI.",3,Just OK,Its better than most of whats on the TV these days but like some others I was disappointed with the writing in both this and the preceding season. I don't know if they ran out of ideas or strayed from the original premise to much for my liking but it just wasn't the old CSI.,neutral,275,55
+"
+They feel great and warm, but I haven't used them in a snow storm yet.",4,Works well in 20 degree weather!!!,"They feel great and warm, but I haven't used them in a snow storm yet.",positive,70,15
+"
+The base of this game where the lines run out to the plunger do not allow the it to lay flat therefore the rockets lay sideways not allowing them to launch upward, only sideway and useless to play this .",1,Does not work because it does not assemble properly.,"The base of this game where the lines run out to the plunger do not allow the it to lay flat therefore the rockets lay sideways not allowing them to launch upward, only sideway and useless to play this .",negative,203,40
+"
+I love the look of this band but the finish scratched off pretty quickly. But you get what you pay for.",3,Cute but poor quality,I love the look of this band but the finish scratched off pretty quickly. But you get what you pay for.,neutral,103,21
+"
+Sound quality is adequate. However, the microphone is not very good. You have to hold the mic close to your mouth. If you let it hang naturally the person you are speaking to cannot hear you. As a bluetooth headset for listening to podcasts it is very good.",3,the microphone is not very good. You have to hold the mic close to ...,"Sound quality is adequate. However, the microphone is not very good. You have to hold the mic close to your mouth. If you let it hang naturally the person you are speaking to cannot hear you. As a bluetooth headset for listening to podcasts it is very good.",neutral,257,48
+"
+I use it for swimming laps with books on tape. If you can get the ear buds positioned perfectly....it is a DREAM and the laps melts away. It does take some effort to find that place. To the sellers; I wonder if you raised the volume, it might overcome the sealing issues. This being said, the ear buds works better than my daughters i-pod buds in the water.",4,It stays on your ears and can work great.,"I use it for swimming laps with books on tape. If you can get the ear buds positioned perfectly....it is a DREAM and the laps melts away. It does take some effort to find that place. To the sellers; I wonder if you raised the volume, it might overcome the sealing issues. This being said, the ear buds works better than my daughters i-pod buds in the water.",positive,357,68
+"
+Not as good as the old one.",3,Doesn't smell as good as it used to.,Not as good as the old one.,neutral,27,7
+"
+I can’t tell which way to put them in. On the basis that the thicker more folded side points out, the arrows are right. On the basis that the tabs must face out, the arrows are wrong. It seems others have gone with tab out but the filter is definitely thicker and more of a folded appearance on the tabs in side. I hope manufacturer can clarify as the consumer thread seems at odds.",2,I can’t tell which way to put them in. ...,"I cant tell which way to put them in. On the basis that the thicker more folded side points out, the arrows are right. On the basis that the tabs must face out, the arrows are wrong. It seems others have gone with tab out but the filter is definitely thicker and more of a folded appearance on the tabs in side. I hope manufacturer can clarify as the consumer thread seems at odds.",negative,381,74
+"
+Can't tell if it's working or not. I do know that more than one drop in a small glass of wine will alter the taste for the worse. I may give it another shot, or I may toss it out",2,Not much difference,"Can't tell if it's working or not. I do know that more than one drop in a small glass of wine will alter the taste for the worse. I may give it another shot, or I may toss it out",negative,178,40
+"
+These r very comfortable and cushy..only my foot is a little wide. Would of got 1/2 size bigger.but fits true to size.",5,These r very comfortable and cushy,These r very comfortable and cushy..only my foot is a little wide. Would of got 1/2 size bigger.but fits true to size.,positive,118,22
+"
+Honestly could tell no difference.",3,Not for me,Honestly could tell no difference.,neutral,34,5
+"
+Every time I've tried to use this so far, I have had issues with it the power cutting out or the main brush on the bottom not spinning. When it stops, I try to turn it back on but it will not power back up. If I place it on the charging base, even for a few moments, I can remove it and it powers back on just fine until the next time it powers off. When it's actually working, I really like it. I'll be contacting customer service to see about the issue, I've had good experiences with Eufy's customer service in the past, so I expect that they'll be able to help me figure out the problem. When they do, I will revise this review accordingly.",2,I probably got a defective one.,"Every time I've tried to use this so far, I have had issues with it the power cutting out or the main brush on the bottom not spinning. When it stops, I try to turn it back on but it will not power back up. If I place it on the charging base, even for a few moments, I can remove it and it powers back on just fine until the next time it powers off. When it's actually working, I really like it. I'll be contacting customer service to see about the issue, I've had good experiences with Eufy's customer service in the past, so I expect that they'll be able to help me figure out the problem. When they do, I will revise this review accordingly.",negative,644,128
+"
+Ordered a M, they sent an XL. No return policy? Please send what I ordered",1,wrong size,"Ordered a M, they sent an XL. No return policy? Please send what I ordered",negative,74,15
+"
+I was so excited to get this for my daughter this year! Unfortunately, the package came damaged. I am thinking of a creative way to redo the back because it shows a picture for each day of what is inside. So in my opinion it takes the fun out of it.",2,It will not be a suprise,"I was so excited to get this for my daughter this year! Unfortunately, the package came damaged. I am thinking of a creative way to redo the back because it shows a picture for each day of what is inside. So in my opinion it takes the fun out of it.",negative,249,51
+"
+Its really small and the same as the description and pictures shown except I did not receive any batteries with it. I have not used it as I received it today and did not purchase the batteries as yet so I cannot comment on its battery life and durability. Great item thus far though.",4,the exact same except...,Its really small and the same as the description and pictures shown except I did not receive any batteries with it. I have not used it as I received it today and did not purchase the batteries as yet so I cannot comment on its battery life and durability. Great item thus far though.,positive,283,54
+"
+Product worked for 4 months then stopped. Looking into getting something else.",2,Product did not work,Product worked for 4 months then stopped. Looking into getting something else.,negative,78,12
+"
+Overall I love this mattress protector for its clean materials however after washing according to care instructions it shrunk noticeably. I have to really pull and stretch it in order for it to fit on the mattress Even so, the protective part does not cover the entire mattress.",3,Wish it didn’t shrink!,"Overall I love this mattress protector for its clean materials however after washing according to care instructions it shrunk noticeably. I have to really pull and stretch it in order for it to fit on the mattress Even so, the protective part does not cover the entire mattress.",neutral,278,48
+"
+The art is beautiful and the only reason why I give 3 stars is because the lack of RACIAL DIVERSITY I am sad to see that the images are not reflective of our culture and community. So artist...please be mindful of this and the patterns you are helping to perpetuate that really hurt our community.",3,The art is beautiful and the only reason why I give 3 stars ...,The art is beautiful and the only reason why I give 3 stars is because the lack of RACIAL DIVERSITY I am sad to see that the images are not reflective of our culture and community. So artist...please be mindful of this and the patterns you are helping to perpetuate that really hurt our community.,neutral,297,55
+"
+After being on my valve stems for seven months, these caps could not be removed. They had to be cut off, which destroyed the valve stem. they also turned from black to a golden color. A very bad idea to use these. Corroded terribly.",1,Do not use this product!,"After being on my valve stems for seven months, these caps could not be removed. They had to be cut off, which destroyed the valve stem. they also turned from black to a golden color. A very bad idea to use these. Corroded terribly.",negative,232,44
+"
+Great if it’s just a small amount of liquid sitting on fabric for a short amount of time, but if a large amount of liquid sits on this for 4hours or more (I bought this for my senior dog to try to protect the bedding while I’m at work for 8 hours) is will leak through.",2,Great if it’s just a small amount of liquid sitting ...,"Great if its just a small amount of liquid sitting on fabric for a short amount of time, but if a large amount of liquid sits on this for 4hours or more (I bought this for my senior dog to try to protect the bedding while Im at work for 8 hours) is will leak through.",negative,267,56
+"
+I Love my phone case!!! I get SO MANY compliments on it!! I get asked all the time, “where did you get it?!!” People are surprised that I got it from Amazon and not from a Disney location.",5,Perfect for Disneyland and everyday!,"I Love my phone case!!! I get SO MANY compliments on it!! I get asked all the time, where did you get it?!! People are surprised that I got it from Amazon and not from a Disney location.",positive,186,38
+"
+It’s not that great so you can work with it",2,It’s not that great so you can work with it,Its not that great so you can work with it,negative,42,10
+"
+These are just what I have been looking for to add an extra temp switch to an aluminum crossover on my 1998 Ford F-150.",5,It is weld on.,These are just what I have been looking for to add an extra temp switch to an aluminum crossover on my 1998 Ford F-150.,positive,119,24
+"
+Great book for someone who has lost a pet.",5,Five Stars,Great book for someone who has lost a pet.,positive,42,9
+"
+One of the 2 sensors were defective and could not pair to thermostat.Return for replacement. Hope replacement works properly.",3,Three Stars,One of the 2 sensors were defective and could not pair to thermostat.Return for replacement. Hope replacement works properly.,neutral,125,19
+"
+these fit my vacuum great! went by photo because out model was in target but not listed anywhere. Thank you",5,these fit my vacuum great! went by photo because out model was in ...,these fit my vacuum great! went by photo because out model was in target but not listed anywhere. Thank you,positive,107,20
+"
+"" I took one pill a day and I think it helped. I can't say for sure, but it did seem to help balance me out hormonally. I'd like more to know for sure as I wasn't consistent with it. """,4,Want to try more again and be consistent to really know,""" I took one pill a day and I think it helped. I can't say for sure, but it did seem to help balance me out hormonally. I'd like more to know for sure as I wasn't consistent with it. """,positive,184,41
+"
+The packaging was broken, box ripped open, and got wet inside, I'm guessing from rain. I overpay by a $160, I expect great packaging.",2,I expect great packaging.,"The packaging was broken, box ripped open, and got wet inside, I'm guessing from rain. I overpay by a $160, I expect great packaging.",negative,133,24
+"
+Very very small, pictures are deceiving.",2,Value,"Very very small, pictures are deceiving.",negative,40,6
+"
+earlier delivery than expected",4,Four Stars,earlier delivery than expected,positive,30,4
+"
+Battery worked fantastic, until it didn’t. The power button randomly fell off and now it is useless. Owned it for around 3 months.",2,Don’t buy too fragile,"Battery worked fantastic, until it didnt. The power button randomly fell off and now it is useless. Owned it for around 3 months.",negative,129,23
+"
+Beautiful dress! I'm 5'7 and 140 pounds. I ordered a small for a tighter fit, but it was still a little loose.",4,❤,"Beautiful dress! I'm 5'7 and 140 pounds. I ordered a small for a tighter fit, but it was still a little loose.",positive,110,22
+"
+I bought this product for my daughter's birthday a couple months early and when she just went to use them in the pool none of them will inflate and now my return window is closed so I'm stuck with 4 tubes that won't inflate. Waste of money and a very sad 3 year old!!!",1,Waste of money!,I bought this product for my daughter's birthday a couple months early and when she just went to use them in the pool none of them will inflate and now my return window is closed so I'm stuck with 4 tubes that won't inflate. Waste of money and a very sad 3 year old!!!,negative,268,54
+"
+I have orders this twice and both times I have gotten two chicken seasonings and NO STEAK SEASONINGS. The label says Steak and Chicken on the package, see photo, and that is what I ordered. I ordered a second time and again the same error. I am very disappointed, there is no return for your mistake. Please send me 2 steak seasonings at no charge for merchandise or seasonings. Please see photos.",1,Errors in shipment,"I have orders this twice and both times I have gotten two chicken seasonings and NO STEAK SEASONINGS. The label says Steak and Chicken on the package, see photo, and that is what I ordered. I ordered a second time and again the same error. I am very disappointed, there is no return for your mistake. Please send me 2 steak seasonings at no charge for merchandise or seasonings. Please see photos.",negative,397,72
+"
+I am still working on crate training my two puppies so I have not used these much. I dont want to say "" they are great"" when I have not had much experience yet. I will come back and edit my review when they have more exposure. But so far so good!",3,Pet dishes,"I am still working on crate training my two puppies so I have not used these much. I dont want to say "" they are great"" when I have not had much experience yet. I will come back and edit my review when they have more exposure. But so far so good!",neutral,246,52
+"
+Well mad and does the job",5,Five Stars,Well mad and does the job,positive,25,6
+"
+This Harry Potter Hedwig Wing scarf is very nice. It's an officially licensed product that has a nice wingspan and features Hedwig with a letter in his beak. My daughter loves Harry Potter and especially Hedwig, so when I saw this scarf I had to get it for her. Please note that this is a very light scarf. It won't protect you from any severely cold weather, but it's perfect for early fall evenings and during the day when the sun is out. I highly recommend this lovely scarf.",4,Hedwig Delivers,"This Harry Potter Hedwig Wing scarf is very nice. It's an officially licensed product that has a nice wingspan and features Hedwig with a letter in his beak. My daughter loves Harry Potter and especially Hedwig, so when I saw this scarf I had to get it for her. Please note that this is a very light scarf. It won't protect you from any severely cold weather, but it's perfect for early fall evenings and during the day when the sun is out. I highly recommend this lovely scarf.",positive,478,89
+"
+It's hard to tell what I like or dislike about this product. I've been waiting for over a week for it to be delivered. The tracking says it's been out for delivery for the past 7 days. The seller still has yet to contact me.",1,You may or may not get it,It's hard to tell what I like or dislike about this product. I've been waiting for over a week for it to be delivered. The tracking says it's been out for delivery for the past 7 days. The seller still has yet to contact me.,negative,224,45
+"
+Not as nice quality as the brand dice, but still are very pretty.",4,Four Stars,"Not as nice quality as the brand dice, but still are very pretty.",positive,65,13
+"
+I didn't like the texture. It's not cotton so doesn't soak sweat.",2,These are really poor at absorbing sweat.,I didn't like the texture. It's not cotton so doesn't soak sweat.,negative,65,12
+"
+returned. very cheap looking.",1,returned,returned. very cheap looking.,negative,29,4
+"
+Chemo cap for cancer patients. I didn’t care for the material returned",3,Chemo cap,Chemo cap for cancer patients. I didnt care for the material returned,neutral,69,12
+"
+I think this is a very good product. especially for the price. I used it on my truck and it turned out really good. Highly recommend this product.",4,Very Durable,I think this is a very good product. especially for the price. I used it on my truck and it turned out really good. Highly recommend this product.,positive,146,28
+"
+These are cute but super squeaky if you like sounding like sponge bob when you walk. They also wear and tear super fast.",1,Come on.,These are cute but super squeaky if you like sounding like sponge bob when you walk. They also wear and tear super fast.,negative,120,23
+"
+I got this mop in November. Today it broke. The part that attaches the pole to the revolving part on the mop-head broke off. I was happy with it until today.",3,Part that attaches pole to mop-head breaks.,I got this mop in November. Today it broke. The part that attaches the pole to the revolving part on the mop-head broke off. I was happy with it until today.,neutral,157,31
+"
+These cables don't seem to work reliably with all of our iPhones. We sometimes have to remove the plug and try again to get it to 'connect' - doesn't work with our oldest iPhone (iPhone 6) at all.",3,Nice looking but not reliable,These cables don't seem to work reliably with all of our iPhones. We sometimes have to remove the plug and try again to get it to 'connect' - doesn't work with our oldest iPhone (iPhone 6) at all.,neutral,196,38
+"
+Love mam and all their products. Only reason I gave 4 star was I ordered the glow in dark pink and purple stars pacifiers and got a bird and bunny one which isn’t as cute or bright as the ones I ordered.",4,Love mam but wrong design came,Love mam and all their products. Only reason I gave 4 star was I ordered the glow in dark pink and purple stars pacifiers and got a bird and bunny one which isnt as cute or bright as the ones I ordered.,positive,202,42
+"
+This shirt was just all wrong for me. The color seemed more like dull dirty biege. The waist cut did not feel right at all. Would be better straight with a release pleat. Pleated neckline with the petal sleeve was too busy for me. Returned.",3,Never would buy in person,This shirt was just all wrong for me. The color seemed more like dull dirty biege. The waist cut did not feel right at all. Would be better straight with a release pleat. Pleated neckline with the petal sleeve was too busy for me. Returned.,neutral,240,45
+"
+These are very uncomfortable and I will be returning them.",2,Two Stars,These are very uncomfortable and I will be returning them.,negative,58,10
+"
+Does what it's supposed to do. Allows me to charge my phone wirelessly in my car. The only downside is that there isn't a version of this (that I know of) that hooks into a CD slot instead of a vent. The vent on my car isn't in the best place, so I kind of hit my phone when I'm driving with my right hand, but that's not this product's fault.",5,Works good.,"Does what it's supposed to do. Allows me to charge my phone wirelessly in my car. The only downside is that there isn't a version of this (that I know of) that hooks into a CD slot instead of a vent. The vent on my car isn't in the best place, so I kind of hit my phone when I'm driving with my right hand, but that's not this product's fault.",positive,343,71
+"
+I am so happy there was 4 in pack both for both of us. Very happy now. It came just in time. Now we can relax in a chair or bed with ease without twisting our bodies all weird.",5,Just what I needed Good quality and good service.,I am so happy there was 4 in pack both for both of us. Very happy now. It came just in time. Now we can relax in a chair or bed with ease without twisting our bodies all weird.,positive,176,39
+"
+The story is evident to adults but the kids will probably not get the inferences. It will have to be explained to them.",3,Cute story,The story is evident to adults but the kids will probably not get the inferences. It will have to be explained to them.,neutral,119,23
+"
+Desk supposed to come in 3 days, after 3 days shipping was delayed to another 3 more days.",2,Bad Shipping,"Desk supposed to come in 3 days, after 3 days shipping was delayed to another 3 more days.",negative,90,18
+"
+This is a well made high pressure shower head. It’s light and the chrome finish makes it really attractive. Easy to install and has 2 settings to your liking.",5,Well made high pressure shower head,This is a well made high pressure shower head. Its light and the chrome finish makes it really attractive. Easy to install and has 2 settings to your liking.,positive,157,29
+"
+This unit would be good if the internal fan wasn't defective. Not sure if it's a cheap quality fan but it's whirring really loud like it's going at 1 million RPM or something. Worked fine for a month with low noise but now I'm afraid that the fan is going to cause some issues so we can't leave it plugged in especially if we leave the house. It could catch fire or something.",1,Internal Fan Issues,This unit would be good if the internal fan wasn't defective. Not sure if it's a cheap quality fan but it's whirring really loud like it's going at 1 million RPM or something. Worked fine for a month with low noise but now I'm afraid that the fan is going to cause some issues so we can't leave it plugged in especially if we leave the house. It could catch fire or something.,negative,376,73
+"
+Fit was very good and good value for the money.",5,Good price for these filters.,Fit was very good and good value for the money.,positive,47,10
+"
+My daughter loved it. She takes it to school everyday. Good quality",5,Five Stars,My daughter loved it. She takes it to school everyday. Good quality,positive,67,12
+"
+I really like the product and can’t wait to display the way I would like to. The only thing, I thought it came with wire or rope to hang with. Thanks",4,I really like the product and can’t wait to display the way ...,"I really like the product and cant wait to display the way I would like to. The only thing, I thought it came with wire or rope to hang with. Thanks",positive,148,31
+"
+The product works great in lowering cholesterol, but they are not very tasty. I loved the caramel flavor they use to have.",3,They work!,"The product works great in lowering cholesterol, but they are not very tasty. I loved the caramel flavor they use to have.",neutral,122,22
+"
+Sometimes it does not recognize my iPhone and I have to unplug and replug. I have that same problem with my earphones.",2,Triple plug in,Sometimes it does not recognize my iPhone and I have to unplug and replug. I have that same problem with my earphones.,negative,118,22
+"
+Great product for the money. Worked as described. Easy to read and back lightning was a plus.",5,Value for the money,Great product for the money. Worked as described. Easy to read and back lightning was a plus.,positive,93,17
+"
+It’s not a stable mop it does the job so-so but I wouldn’t buy it again",2,It’s not a stable mop it does the job so-so ...,Its not a stable mop it does the job so-so but I wouldnt buy it again,negative,69,16
+"
+Very strong. Worked on eliminating a recurring bump on nose.",5,Five Stars,Very strong. Worked on eliminating a recurring bump on nose.,positive,60,10
+"
+Was looking for a horizontal badge holder for an upcoming convention that was appropriate to wear.... nice but not flashy. One of the few ""professional looking"" badge holders out there. Goes with any outfit I might wear.",5,Great product for price,"Was looking for a horizontal badge holder for an upcoming convention that was appropriate to wear.... nice but not flashy. One of the few ""professional looking"" badge holders out there. Goes with any outfit I might wear.",positive,220,37
+"
+Works great based on the short timeframe we've had it.",5,Works great,Works great based on the short timeframe we've had it.,positive,54,10
+"
+Like wax paper, far inferior to their old parchment triangles. The Ateco 450 is far superior and similar to Wilton's old paper.",1,Like wax paper,"Like wax paper, far inferior to their old parchment triangles. The Ateco 450 is far superior and similar to Wilton's old paper.",negative,127,22
+"
+I purchased this item and when I received it I was very upset. My item had scratches all over and it wasn't even a cocktail shaker but a cup with a straw... Very displeased.",1,False advertising,I purchased this item and when I received it I was very upset. My item had scratches all over and it wasn't even a cocktail shaker but a cup with a straw... Very displeased.,negative,173,34
+"
+It does not work well with thicker body lotions like Aveeno. You have to keep it filled or push the body lotion with your fingers to ensure contact with the balls. Basically you need to complete fill it and add more body lotion after every application. Not sure how is working so well for others.",1,Does not dispense thicker body lotions...,It does not work well with thicker body lotions like Aveeno. You have to keep it filled or push the body lotion with your fingers to ensure contact with the balls. Basically you need to complete fill it and add more body lotion after every application. Not sure how is working so well for others.,negative,296,55
+"
+These are very comfortable and not super noticeable. I tested them out at a 4 hour hard rock concert and stood maybe 20 feet away from the speakers. Sound was a bit muffled but couldn’t complain. Afterwards I still heard ringing in my ears for two days straight, which is what I brought these to prevent in the first place... not very sure these were effective in protecting my eardrums. These would be more useful at a quieter event.",2,Not good for concerts,"These are very comfortable and not super noticeable. I tested them out at a 4 hour hard rock concert and stood maybe 20 feet away from the speakers. Sound was a bit muffled but couldnt complain. Afterwards I still heard ringing in my ears for two days straight, which is what I brought these to prevent in the first place... not very sure these were effective in protecting my eardrums. These would be more useful at a quieter event.",negative,433,79
+"
+This works great for mobile headphones to connect them to a PC.",5,Five Stars,This works great for mobile headphones to connect them to a PC.,positive,63,12

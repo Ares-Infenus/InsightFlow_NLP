@@ -1,0 +1,15 @@
+.git
+.github
+.venv
+venv
+.env
+notebooks/
+tests/
+docs/
+data/raw/
+data/processed/
+*.md
+.gitignore
+.dockerignore
+Makefile
+LICENSE

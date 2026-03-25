@@ -1,0 +1,50 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Environment
+.env
+
+# Data (download with scripts)
+data/raw/
+data/processed/
+data/results/
+
+# Models (download/train with scripts)
+models/sentiment/
+models/ner/
+models/topics/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Testing
+htmlcov/
+.coverage
+.pytest_cache/
+
+# Linting
+.mypy_cache/
+.ruff_cache/
+
+# Docker
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

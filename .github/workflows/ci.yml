@@ -1,0 +1,67 @@
+name: CI Pipeline
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+jobs:
+  lint:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          pip install ruff black mypy
+
+      - name: Run Ruff linter
+        run: ruff check src/ tests/
+
+      - name: Check formatting
+        run: ruff format --check src/ tests/
+
+  test:
+    runs-on: ubuntu-latest
+    needs: lint
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          pip install -r requirements-dev.txt
+          python -m spacy download en_core_web_sm
+
+      - name: Run tests
+        env:
+          SPACY_MODEL: en_core_web_sm
+          SENTIMENT_MODEL: cardiffnlp/twitter-roberta-base-sentiment-latest
+        run: pytest tests/ -v --tb=short -m "not slow"
+
+  docker-build:
+    runs-on: ubuntu-latest
+    needs: test
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Build API image
+        run: docker build -f Dockerfile.api -t nlp-api:test .
+
+      - name: Build Dashboard image
+        run: docker build -f Dockerfile.dashboard -t nlp-dashboard:test .
+
+      - name: Verify images
+        run: |
+          docker images | grep nlp-

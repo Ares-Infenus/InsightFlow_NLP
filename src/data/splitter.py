@@ -53,9 +53,7 @@ def split_dataset(
         stratify=stratify_temp,
     )
 
-    logger.info(
-        f"Split sizes — train: {len(train_df)}, val: {len(val_df)}, test: {len(test_df)}"
-    )
+    logger.info(f"Split sizes — train: {len(train_df)}, val: {len(val_df)}, test: {len(test_df)}")
 
     return (
         train_df.reset_index(drop=True),

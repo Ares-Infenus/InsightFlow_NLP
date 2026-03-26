@@ -96,12 +96,14 @@ def _display_batch_results(data: dict):
     st.subheader("Detailed Results")
     rows = []
     for r in results:
-        rows.append({
-            "Text": r["text"][:100] + ("..." if len(r["text"]) > 100 else ""),
-            "Sentiment": r["sentiment"]["label"],
-            "Confidence": f"{r['sentiment']['score']:.2%}",
-            "Entities": r["ner"]["total_entities"],
-        })
+        rows.append(
+            {
+                "Text": r["text"][:100] + ("..." if len(r["text"]) > 100 else ""),
+                "Sentiment": r["sentiment"]["label"],
+                "Confidence": f"{r['sentiment']['score']:.2%}",
+                "Entities": r["ner"]["total_entities"],
+            }
+        )
 
     df = pd.DataFrame(rows)
     st.dataframe(df, use_container_width=True)

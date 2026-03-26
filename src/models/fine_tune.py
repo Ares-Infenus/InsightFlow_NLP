@@ -33,16 +33,20 @@ def compute_metrics(eval_pred):
 
 def prepare_dataset(df: pd.DataFrame, tokenizer, max_length: int = 512) -> Dataset:
     """Convert DataFrame to tokenized HuggingFace Dataset."""
-    dataset = Dataset.from_pandas(df[["clean_text", "sentiment_label"]].rename(
-        columns={"clean_text": "text", "sentiment_label": "label"}
-    ))
+    dataset = Dataset.from_pandas(
+        df[["clean_text", "sentiment_label"]].rename(
+            columns={"clean_text": "text", "sentiment_label": "label"}
+        )
+    )
 
     dataset = dataset.map(
         lambda x: {"label": LABEL2ID[x["label"]]},
     )
 
     dataset = dataset.map(
-        lambda x: tokenizer(x["text"], truncation=True, padding="max_length", max_length=max_length),
+        lambda x: tokenizer(
+            x["text"], truncation=True, padding="max_length", max_length=max_length
+        ),
         batched=True,
     )
 

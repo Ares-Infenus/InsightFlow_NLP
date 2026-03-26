@@ -29,9 +29,7 @@ def render(api_base_url: str):
                 st.pyplot(fig)
 
         except httpx.HTTPError:
-            st.warning(
-                "Topic model not available. Train it with `make train-topics`."
-            )
+            st.warning("Topic model not available. Train it with `make train-topics`.")
 
     # Analyze single text
     st.divider()

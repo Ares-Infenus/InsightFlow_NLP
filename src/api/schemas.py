@@ -4,6 +4,7 @@ from pydantic import BaseModel, Field
 
 # ── Requests ──────────────────────────────────────────
 
+
 class TextRequest(BaseModel):
     text: str = Field(..., min_length=1, max_length=10000, description="Text to analyze")
 
@@ -13,6 +14,7 @@ class BatchTextRequest(BaseModel):
 
 
 # ── Sentiment ─────────────────────────────────────────
+
 
 class SentimentResult(BaseModel):
     label: str
@@ -26,6 +28,7 @@ class SentimentResponse(BaseModel):
 
 
 # ── NER ───────────────────────────────────────────────
+
 
 class EntityItem(BaseModel):
     text: str
@@ -47,6 +50,7 @@ class NERResponse(BaseModel):
 
 # ── Topics ────────────────────────────────────────────
 
+
 class TopicItem(BaseModel):
     topic_id: int
     probability: float
@@ -64,6 +68,7 @@ class TopicResponse(BaseModel):
 
 # ── Full Analysis ─────────────────────────────────────
 
+
 class FullAnalysisResponse(BaseModel):
     text: str
     sentiment: SentimentResult
@@ -72,6 +77,7 @@ class FullAnalysisResponse(BaseModel):
 
 
 # ── Batch ─────────────────────────────────────────────
+
 
 class BatchResultItem(BaseModel):
     text: str
@@ -87,12 +93,14 @@ class BatchResponse(BaseModel):
 
 # ── Health ────────────────────────────────────────────
 
+
 class HealthResponse(BaseModel):
     status: str
     models: dict[str, bool]
 
 
 # ── Topics Info ───────────────────────────────────────
+
 
 class TopicInfo(BaseModel):
     topic_id: int

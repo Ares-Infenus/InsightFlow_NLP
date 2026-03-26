@@ -10,21 +10,24 @@ from src.data.splitter import split_dataset
 @pytest.fixture
 def sample_dataframe():
     """Create a sample DataFrame for pipeline testing."""
-    return pd.DataFrame({
-        "text": [
-            "Excellent product, highly recommend!",
-            "Terrible quality, do not buy.",
-            "Average product, nothing special.",
-            "Love this item, works perfectly!",
-            "Worst purchase ever, broke immediately.",
-            "It's fine, does what it's supposed to.",
-            "Amazing quality and fast shipping!",
-            "Not worth the money at all.",
-            "Decent for the price, no complaints.",
-            "Best thing I've ever bought!",
-        ] * 10,
-        "rating": [5, 1, 3, 5, 1, 3, 5, 1, 3, 5] * 10,
-    })
+    return pd.DataFrame(
+        {
+            "text": [
+                "Excellent product, highly recommend!",
+                "Terrible quality, do not buy.",
+                "Average product, nothing special.",
+                "Love this item, works perfectly!",
+                "Worst purchase ever, broke immediately.",
+                "It's fine, does what it's supposed to.",
+                "Amazing quality and fast shipping!",
+                "Not worth the money at all.",
+                "Decent for the price, no complaints.",
+                "Best thing I've ever bought!",
+            ]
+            * 10,
+            "rating": [5, 1, 3, 5, 1, 3, 5, 1, 3, 5] * 10,
+        }
+    )
 
 
 class TestDataPipeline:

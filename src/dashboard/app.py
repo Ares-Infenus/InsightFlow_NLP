@@ -40,10 +40,7 @@ def main():
             st.error("API not reachable")
 
     st.sidebar.markdown("---")
-    st.sidebar.markdown(
-        "**NLP Enterprise Analyzer** v1.0.0\n\n"
-        "Sentiment | NER | Topics"
-    )
+    st.sidebar.markdown("**NLP Enterprise Analyzer** v1.0.0\n\nSentiment | NER | Topics")
 
     # Render selected page
     if page == "Sentiment Analysis":

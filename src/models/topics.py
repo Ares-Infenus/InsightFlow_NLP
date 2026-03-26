@@ -21,10 +21,7 @@ STOP_WORDS = set(stopwords.words("english"))
 def tokenize_for_lda(text: str) -> list[str]:
     """Tokenize and filter text for LDA processing."""
     tokens = word_tokenize(text.lower())
-    return [
-        t for t in tokens
-        if t.isalpha() and len(t) > 2 and t not in STOP_WORDS
-    ]
+    return [t for t in tokens if t.isalpha() and len(t) > 2 and t not in STOP_WORDS]
 
 
 class TopicModeler:
@@ -90,11 +87,13 @@ class TopicModeler:
         topics = []
         for topic_id in range(self.num_topics):
             word_weights = self.lda_model.show_topic(topic_id, topn=num_words)
-            topics.append({
-                "topic_id": topic_id,
-                "words": [w for w, _ in word_weights],
-                "weights": [round(float(p), 4) for _, p in word_weights],
-            })
+            topics.append(
+                {
+                    "topic_id": topic_id,
+                    "words": [w for w, _ in word_weights],
+                    "weights": [round(float(p), 4) for _, p in word_weights],
+                }
+            )
         return topics
 
     def analyze(self, text: str) -> dict:
@@ -107,8 +106,7 @@ class TopicModeler:
         topic_dist = self.lda_model.get_document_topics(bow, minimum_probability=0.01)
 
         topics = [
-            {"topic_id": int(tid), "probability": round(float(prob), 4)}
-            for tid, prob in topic_dist
+            {"topic_id": int(tid), "probability": round(float(prob), 4)} for tid, prob in topic_dist
         ]
 
         dominant = max(topics, key=lambda x: x["probability"]) if topics else None

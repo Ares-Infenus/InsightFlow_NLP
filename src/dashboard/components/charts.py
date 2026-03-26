@@ -13,13 +13,17 @@ def sentiment_pie_chart(sentiment_counts: dict[str, int]) -> go.Figure:
     values = list(sentiment_counts.values())
     chart_colors = [colors.get(label, "#95a5a6") for label in labels]
 
-    fig = go.Figure(data=[go.Pie(
-        labels=labels,
-        values=values,
-        marker=dict(colors=chart_colors),
-        textinfo="label+percent",
-        hole=0.3,
-    )])
+    fig = go.Figure(
+        data=[
+            go.Pie(
+                labels=labels,
+                values=values,
+                marker=dict(colors=chart_colors),
+                textinfo="label+percent",
+                hole=0.3,
+            )
+        ]
+    )
     fig.update_layout(title="Sentiment Distribution", showlegend=True)
     return fig
 
@@ -44,12 +48,16 @@ def entity_bar_chart(entity_counts: dict[str, int], title: str = "Entity Types")
     labels = [item[0] for item in sorted_items]
     values = [item[1] for item in sorted_items]
 
-    fig = go.Figure(data=[go.Bar(
-        x=values,
-        y=labels,
-        orientation="h",
-        marker_color="#3498db",
-    )])
+    fig = go.Figure(
+        data=[
+            go.Bar(
+                x=values,
+                y=labels,
+                orientation="h",
+                marker_color="#3498db",
+            )
+        ]
+    )
     fig.update_layout(title=title, xaxis_title="Count", yaxis_title="Entity Type")
     return fig
 

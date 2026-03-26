@@ -59,10 +59,12 @@ class TestSentimentLabel:
 
 class TestPreprocessDataframe:
     def test_basic_preprocessing(self):
-        df = pd.DataFrame({
-            "text": ["Great product!", "<b>Bad</b> item", "  "],
-            "rating": [5, 1, 3],
-        })
+        df = pd.DataFrame(
+            {
+                "text": ["Great product!", "<b>Bad</b> item", "  "],
+                "rating": [5, 1, 3],
+            }
+        )
         result = preprocess_dataframe(df)
 
         assert "clean_text" in result.columns

@@ -73,9 +73,11 @@ class NERAnalyzer:
                 label = ent["label"]
                 entity_counts[label] = entity_counts.get(label, 0) + 1
 
-            results.append({
-                "entities": entities,
-                "entity_counts": entity_counts,
-                "total_entities": len(entities),
-            })
+            results.append(
+                {
+                    "entities": entities,
+                    "entity_counts": entity_counts,
+                    "total_entities": len(entities),
+                }
+            )
         return results

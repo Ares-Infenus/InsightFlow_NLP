@@ -1,7 +1,7 @@
 """Sentiment analysis dashboard page."""
 
-import streamlit as st
 import httpx
+import streamlit as st
 
 from src.dashboard.components.charts import sentiment_pie_chart
 

@@ -4,10 +4,10 @@ from functools import lru_cache
 
 from loguru import logger
 
+from src.config import settings
 from src.models.ner import NERAnalyzer
 from src.models.sentiment import SentimentAnalyzer
 from src.models.topics import TopicModeler
-from src.config import settings
 
 
 @lru_cache

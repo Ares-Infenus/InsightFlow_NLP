@@ -1,7 +1,6 @@
 """Unit tests for the text preprocessor."""
 
 import pandas as pd
-import pytest
 
 from src.data.preprocessor import (
     add_sentiment_label,

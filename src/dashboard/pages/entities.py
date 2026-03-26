@@ -1,7 +1,7 @@
 """NER (Named Entity Recognition) dashboard page."""
 
-import streamlit as st
 import httpx
+import streamlit as st
 
 from src.dashboard.components.charts import entity_bar_chart, top_entities_chart
 

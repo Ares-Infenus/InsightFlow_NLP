@@ -1,8 +1,8 @@
 """Topic modeling wrapper using Gensim LDA."""
 
-import pickle
 from pathlib import Path
 
+import nltk
 from gensim import corpora, models
 from gensim.models.coherencemodel import CoherenceModel
 from loguru import logger
@@ -10,9 +10,6 @@ from nltk.corpus import stopwords
 from nltk.tokenize import word_tokenize
 
 from src.config import settings
-
-# Ensure NLTK data is available
-import nltk
 
 nltk.download("punkt", quiet=True)
 nltk.download("punkt_tab", quiet=True)

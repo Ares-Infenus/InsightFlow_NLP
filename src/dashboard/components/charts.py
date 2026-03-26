@@ -1,8 +1,8 @@
 """Plotly chart generation functions."""
 
+import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
-import pandas as pd
 
 
 def sentiment_pie_chart(sentiment_counts: dict[str, int]) -> go.Figure:
@@ -11,7 +11,7 @@ def sentiment_pie_chart(sentiment_counts: dict[str, int]) -> go.Figure:
 
     labels = list(sentiment_counts.keys())
     values = list(sentiment_counts.values())
-    chart_colors = [colors.get(l, "#95a5a6") for l in labels]
+    chart_colors = [colors.get(label, "#95a5a6") for label in labels]
 
     fig = go.Figure(data=[go.Pie(
         labels=labels,

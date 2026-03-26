@@ -81,7 +81,7 @@ async def analyze_batch_csv(
     try:
         df = pd.read_csv(io.BytesIO(content))
     except Exception as e:
-        raise HTTPException(status_code=400, detail=f"Could not parse CSV: {e}")
+        raise HTTPException(status_code=400, detail=f"Could not parse CSV: {e}") from None
 
     if "text" not in df.columns:
         raise HTTPException(status_code=400, detail="CSV must contain a 'text' column.")

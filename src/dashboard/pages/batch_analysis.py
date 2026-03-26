@@ -1,10 +1,10 @@
 """Batch analysis dashboard page."""
 
-import streamlit as st
 import httpx
 import pandas as pd
+import streamlit as st
 
-from src.dashboard.components.charts import sentiment_pie_chart, entity_bar_chart
+from src.dashboard.components.charts import entity_bar_chart, sentiment_pie_chart
 
 
 def render(api_base_url: str):

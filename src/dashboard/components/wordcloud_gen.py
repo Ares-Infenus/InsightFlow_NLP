@@ -14,7 +14,7 @@ def generate_topic_wordcloud(words: list[str], weights: list[float]) -> plt.Figu
     Returns:
         Matplotlib Figure with the word cloud.
     """
-    word_freq = dict(zip(words, weights))
+    word_freq = dict(zip(words, weights, strict=False))
 
     wc = WordCloud(
         width=800,

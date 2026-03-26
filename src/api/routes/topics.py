@@ -5,10 +5,10 @@ from fastapi import APIRouter, Depends, HTTPException
 from src.api.dependencies import get_topic_modeler
 from src.api.schemas import (
     TextRequest,
+    TopicInfo,
     TopicResponse,
     TopicResult,
     TopicsListResponse,
-    TopicInfo,
 )
 from src.models.topics import TopicModeler
 

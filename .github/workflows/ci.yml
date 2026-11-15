@@ -19,7 +19,7 @@ jobs:
 
       - name: Install dependencies
         run: |
-          pip install ruff black mypy
+          pip install ruff==0.17.5 black mypy
 
       - name: Run Ruff linter
         run: ruff check src/ tests/
